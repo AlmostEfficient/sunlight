@@ -1,0 +1,1 @@
+https://api.doc.govt.nz/apis/go4iy371bf/v2/public-campsites-v2
